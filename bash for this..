@@ -1,0 +1,1 @@
+python3 make_32mbhd_onebus.py Caramelldansen.mp4 out_32mbhd_dpcm_3z.nes --zones 3 --aspect fit
